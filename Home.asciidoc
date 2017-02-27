@@ -1,0 +1,3 @@
+Welcome to the C-Project wiki!
+
+资源用于学习C语言。
